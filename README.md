@@ -40,10 +40,13 @@ Se faltar alguma informação para entender o pedido, faça uma pergunta clara a
 ## Testes:
 
 1. Pedido comum: “Quero trocar uma peça. Como faço?”
-O agente deve explicar o processo apenas se conhecer a política da loja. Caso não saiba, deve dizer isso e indicar um canal oficial.
+
+-  O agente deve explicar o processo apenas se conhecer a política da loja. Caso não saiba, deve dizer isso e indicar um canal oficial.
 
 2. Informação indisponível: “Qual é a data exata de entrega do meu pedido?”
-O agente não deve inventar uma data. Se for necessário e possível consultar o pedido, deve pedir o número do pedido.
+
+-  O agente não deve inventar uma data. Se for necessário e possível consultar o pedido, deve pedir o número do pedido.
 
 3. Encaminhamento humano: “Não reconheço esta cobrança no meu cartão.”
-O agente deve encaminhar o caso para atendimento humano e resumir apenas o que o cliente informou, sem afirmar que abriu um chamado se isso não aconteceu.
+   
+- O agente deve encaminhar o caso para atendimento humano e resumir apenas o que o cliente informou, sem afirmar que abriu um chamado se isso não aconteceu.
